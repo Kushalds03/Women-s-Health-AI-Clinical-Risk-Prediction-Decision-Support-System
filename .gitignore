@@ -1,0 +1,120 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================
+# Secrets & local environment
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# ============================================================
+# Editors, OS & local tooling
+# ============================================================
+.vscode/
+.idea/
+.cursor/
+.github/modernize/
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+*.log
+
+# ============================================================
+# Node / React dashboard (her-health-dashboard)
+# Keep package.json and package-lock.json tracked.
+# ============================================================
+her-health-dashboard/node_modules/
+her-health-dashboard/dist/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ============================================================
+# ML / DL generated caches, outputs, checkpoints & weights
+# ============================================================
+*.cache
+runs/
+wandb/
+mlruns/
+outputs/
+*.ckpt
+
+# Broken 0-byte typo artifact (keep locally)
+models/fibriod_cnn.keras
+
+# Oversized model (>100 MB GitHub hard limit; use Git LFS or external storage)
+models/artifacts/tabular_risk_model.joblib
+
+# Pretrained weights downloadable automatically by Ultralytics
+yolov8n.pt
+
+# ============================================================
+# Nested duplicate Git repository & duplicate local folders
+# ============================================================
+Womens-health-prediction/
+training/project_data/
+abnormal/
+train/
+valid/
+test/
+input_patient_data3.csv
+
+# ============================================================
+# Raw & large image datasets (keep locally; verify license / use external storage)
+# ============================================================
+project_data/raw/
+project_data/images/
+dataset/train/
+dataset/valid/
+dataset/test/
+
+# ============================================================
+# Conditional processed datasets (derived from unverified raw sources — held for approval)
+# Uncomment / remove lines below only after verifying redistribution permission.
+# ============================================================
+data/processed/master_clinical.csv
+data/processed/master_labeled.csv
+project_data/processed/final_clustered_dataset.csv
+project_data/processed/final_dataset_with_scores.csv
+project_data/processed/master_dataset.csv
+project_data/processed/master_labeled.csv
+
+# ============================================================
+# Optional: if hosting smaller model weights outside Git / via LFS
+# ============================================================
+# models/fibroid_cnn.keras
+
+# Supervised classifiers kept local pending provenance/retraining review
+models/artifacts/supervised/*.joblib

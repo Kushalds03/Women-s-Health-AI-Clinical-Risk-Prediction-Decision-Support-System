@@ -1,0 +1,16 @@
+# YOLOv11 ultrasound detection — template
+# Place images under datasets/ultrasound/images/{train,val}
+# Place YOLO txt labels under datasets/ultrasound/labels/{train,val}
+#
+# Train: python training/train_ultrasound_yolo.py
+
+path: ../datasets/ultrasound
+train: images/train
+val: images/val
+
+nc: 4
+names:
+  0: fibroid
+  1: ovarian_cyst
+  2: ovary
+  3: abnormal_region

@@ -1,0 +1,70 @@
+{
+  "PCOS": {
+    "n": 541,
+    "positive": 177,
+    "negative": 364,
+    "prevalence": 0.3272,
+    "label_sources": {
+      "real_diagnosis": 541
+    },
+    "trainable": true
+  },
+  "Thyroid": {
+    "n": 1000,
+    "positive": 369,
+    "negative": 631,
+    "prevalence": 0.369,
+    "label_sources": {
+      "lab_threshold": 1000
+    },
+    "trainable": true
+  },
+  "Diabetes": {
+    "n": 541,
+    "positive": 9,
+    "negative": 532,
+    "prevalence": 0.0166,
+    "label_sources": {
+      "lab_threshold": 541
+    },
+    "trainable": false
+  },
+  "Fibroid": {
+    "status": "no_valid_labels",
+    "label_source": "unavailable"
+  },
+  "Endometriosis": {
+    "n": 1000,
+    "positive": 0,
+    "negative": 1000,
+    "prevalence": 0.0,
+    "label_sources": {
+      "proxy_rule": 1000
+    },
+    "trainable": false
+  },
+  "PMS": {
+    "n": 1000,
+    "positive": 0,
+    "negative": 1000,
+    "prevalence": 0.0,
+    "label_sources": {
+      "proxy_rule": 1000
+    },
+    "trainable": false
+  },
+  "Prolactin Disorder": {
+    "n": 541,
+    "positive": 208,
+    "negative": 333,
+    "prevalence": 0.3845,
+    "label_sources": {
+      "lab_threshold": 541
+    },
+    "trainable": true
+  },
+  "Cholesterol": {
+    "status": "no_valid_labels",
+    "label_source": "unavailable"
+  }
+}

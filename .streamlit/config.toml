@@ -1,0 +1,11 @@
+[client]
+# Removes Streamlit’s built-in multipage sidebar (duplicate of our custom nav).
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#6b8cff"
+backgroundColor = "#0c0f1d"
+secondaryBackgroundColor = "#151a2e"
+textColor = "#e8ebff"

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['Apple', 'Banana', 'Burger', 'Chapati', 'Chicken Curry', 'Fries', 'Idli', 'Pizza', 'Rice', 'Soda', 'Tomato', 'Vada']
+
+roboflow:
+  workspace: intel-hackathon
+  project: food-detection-pgfas
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/intel-hackathon/food-detection-pgfas/dataset/2

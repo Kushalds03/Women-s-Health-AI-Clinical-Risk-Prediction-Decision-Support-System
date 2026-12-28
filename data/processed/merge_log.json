@@ -1,0 +1,61 @@
+[
+  {
+    "step": "load_pcos",
+    "rows_before": 0,
+    "rows_after": 541,
+    "unique_patients": 541
+  },
+  {
+    "step": "patient_spine",
+    "rows_before": 0,
+    "rows_after": 1000,
+    "unique_ids": 1000
+  },
+  {
+    "step": "merge_cycle",
+    "rows_before": 1000,
+    "rows_after": 1000,
+    "how": "left",
+    "id_overlap": 1000
+  },
+  {
+    "step": "merge_stress",
+    "rows_before": 1000,
+    "rows_after": 1000,
+    "how": "left",
+    "id_overlap": 1000
+  },
+  {
+    "step": "merge_thyroid",
+    "rows_before": 1000,
+    "rows_after": 1000,
+    "how": "left",
+    "id_overlap": 1000
+  },
+  {
+    "step": "merge_synthetic",
+    "rows_before": 1000,
+    "rows_after": 1000,
+    "how": "left",
+    "id_overlap": 1000
+  },
+  {
+    "step": "merge_pcos",
+    "rows_before": 1000,
+    "rows_after": 1000,
+    "how": "left",
+    "id_overlap": 541
+  },
+  {
+    "step": "dedupe_patient_id",
+    "rows_before": 1000,
+    "rows_after": 1000,
+    "removed": 0
+  },
+  {
+    "step": "final_master",
+    "rows_before": 0,
+    "rows_after": 1000,
+    "columns": 84
+  }
+]
